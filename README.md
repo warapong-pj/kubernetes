@@ -47,6 +47,7 @@ kubernetes/
     ├── secrets-store-csi-driver.yaml # Secrets Store CSI
     ├── values-chaos-mesh.yaml    # Chaos Mesh
     └── values-vault.yaml         # Vault
+```
 
 ## 🎯 Key Components
 
